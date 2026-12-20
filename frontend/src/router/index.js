@@ -11,6 +11,12 @@ const router = createRouter({
       component: () => import('../views/MemberListView.vue'),
       meta: { title: '회원 관리' },
     },
+    {
+      path: '/stocks',
+      name: 'stocks',
+      component: () => import('../views/StockView.vue'),
+      meta: { title: '증권' },
+    },
   ],
 })
 

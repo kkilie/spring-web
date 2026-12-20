@@ -13,6 +13,7 @@ const title = computed(() => route.meta.title ?? '')
       <nav>
         <RouterLink to="/" class="nav-item">대시보드</RouterLink>
         <RouterLink to="/members" class="nav-item">회원 관리</RouterLink>
+        <RouterLink to="/stocks" class="nav-item">증권</RouterLink>
       </nav>
     </aside>
 

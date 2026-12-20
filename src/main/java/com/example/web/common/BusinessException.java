@@ -23,6 +23,11 @@ public class BusinessException extends RuntimeException {
         return new BusinessException(HttpStatus.CONFLICT, message);
     }
 
+    /** 외부 API(키움, 환율 등) 호출 실패 */
+    public static BusinessException badGateway(String message) {
+        return new BusinessException(HttpStatus.BAD_GATEWAY, message);
+    }
+
     public HttpStatus getStatus() {
         return status;
     }
